@@ -1,0 +1,17 @@
+SIET VALUE-ADDED / SKILL DEVELOPMENT INFORMATION
+
+The official SIET website has a value-added-courses section. It lists skill-oriented learning areas associated with different programs, including examples such as:
+- Web development
+- Cloud computing
+- Software testing
+- Embedded systems
+- VLSI
+- AutoCAD
+- CATIA
+- ANSYS
+
+IMPORTANT:
+The exact course list, schedule, eligibility and fees can change. The chatbot should not invent a current schedule or fee. For current details, direct the user to the latest official SIET value-added-course information.
+
+SOURCE:
+https://www.siet.ac.in/value-added-courses

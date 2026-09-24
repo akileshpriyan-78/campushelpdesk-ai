@@ -1,0 +1,25 @@
+SIET HOSTEL
+
+The official SIET campus page states that the campus includes hostels for boys and girls.
+
+Official SIET documents also state that separate hostel facilities for boys and girls are provided on campus.
+
+The campus page also lists:
+- Hostel Canteen
+- Food Court
+
+IMPORTANT:
+The current chatbot knowledge base should NOT invent:
+- Hostel fees
+- Hostel admission dates
+- Room capacity
+- Mess menu
+- Hostel timings
+- Warden phone numbers
+- Rules or curfew timings
+
+Add these only from a current official SIET hostel document.
+
+SOURCE:
+https://www.siet.ac.in/campus-experience
+https://www.siet.ac.in/downloads/SIET-Brochure.pdf

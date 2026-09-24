@@ -2,16 +2,20 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
-from backend.rag_service import get_answer
+from rag.rag_service import ask_campus_helpdesk
+
 
 app = FastAPI(
     title="Campus Helpdesk API",
-    description="Backend API for Campus Helpdesk AI",
+    description="AI-powered college helpdesk for SIET",
     version="1.0.0"
 )
 
 
-# Allow frontend to communicate with backend
+# ============================================================
+# CORS CONFIGURATION
+# ============================================================
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -21,37 +25,50 @@ app.add_middleware(
 )
 
 
-# Request model
+# ============================================================
+# REQUEST MODEL
+# ============================================================
+
 class QuestionRequest(BaseModel):
     question: str
 
 
-# Response model
-class AnswerResponse(BaseModel):
-    answer: str
+# ============================================================
+# HOME ENDPOINT
+# ============================================================
 
-
-# Home / health-check endpoint
 @app.get("/")
 def home():
+
     return {
         "message": "Campus Helpdesk API is running"
     }
 
 
-# Ask endpoint
-@app.post("/ask", response_model=AnswerResponse)
+# ============================================================
+# ASK ENDPOINT
+# ============================================================
+
+@app.post("/ask")
 def ask_question(request: QuestionRequest):
 
-    question = request.question.strip()
+    answer, results = ask_campus_helpdesk(
+        request.question
+    )
 
-    if not question:
-        return {
-            "answer": "Please enter a question."
-        }
+    sources = []
 
-    answer = get_answer(question)
+    for result in results:
+
+        source = result["source"]
+
+        if source not in sources:
+
+            sources.append(source)
+
 
     return {
-        "answer": answer
+        "question": request.question,
+        "answer": answer,
+        "sources": sources
     }
