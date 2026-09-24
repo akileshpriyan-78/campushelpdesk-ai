@@ -1,0 +1,22 @@
+SIET LIBRARY / INFORMATION CENTER
+
+Official SIET documents state that the institution has a Library and Information Center.
+
+The official documents also describe the college as having computer facilities and round-the-clock Internet facilities.
+
+SAFE CHATBOT ANSWER:
+If a user asks whether SIET has a library, the chatbot can answer that official SIET documents identify a Library and Information Center.
+
+DO NOT INVENT:
+- Library opening/closing times
+- Number of books
+- Number of journals
+- Borrowing limits
+- Fine amounts
+- Renewal rules
+- Digital-library credentials
+
+Those details should only be added when supported by a current official SIET document.
+
+SOURCE:
+https://www.siet.ac.in/downloads/SIET-Brochure.pdf

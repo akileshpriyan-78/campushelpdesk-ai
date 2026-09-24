@@ -2,16 +2,15 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
-from backend.rag_service import get_answer
+from rag.rag_service import ask_campus_helpdesk
 
 app = FastAPI(
     title="Campus Helpdesk API",
-    description="Backend API for Campus Helpdesk AI",
+    description="AI-powered college helpdesk for SIET",
     version="1.0.0"
 )
 
-
-# Allow frontend to communicate with backend
+# Allow the frontend to communicate with the backend
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -21,17 +20,10 @@ app.add_middleware(
 )
 
 
-# Request model
 class QuestionRequest(BaseModel):
     question: str
 
 
-# Response model
-class AnswerResponse(BaseModel):
-    answer: str
-
-
-# Home / health-check endpoint
 @app.get("/")
 def home():
     return {
@@ -39,19 +31,21 @@ def home():
     }
 
 
-# Ask endpoint
-@app.post("/ask", response_model=AnswerResponse)
+@app.post("/ask")
 def ask_question(request: QuestionRequest):
 
-    question = request.question.strip()
+    answer, results = ask_campus_helpdesk(
+        request.question
+    )
 
-    if not question:
-        return {
-            "answer": "Please enter a question."
-        }
+    sources = []
 
-    answer = get_answer(question)
+    for result in results:
+        if result["source"] not in sources:
+            sources.append(result["source"])
 
     return {
-        "answer": answer
+        "question": request.question,
+        "answer": answer,
+        "sources": sources
     }

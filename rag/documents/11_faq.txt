@@ -1,0 +1,49 @@
+SIET CAMPUS HELPDESK FAQ
+
+Q: What is the full name of the college?
+A: Sri Shakthi Institute of Engineering and Technology (SIET).
+
+Q: Where is SIET located?
+A: Sri Shakthi Nagar, L & T By-Pass, Chinniyampalayam Post, Coimbatore - 641062, Tamil Nadu, India.
+
+Q: Is SIET autonomous?
+A: Official SIET materials identify the institution as an autonomous institution.
+
+Q: Is SIET affiliated with Anna University?
+A: Official SIET materials state that it is affiliated to Anna University, Chennai.
+
+Q: Is SIET approved by AICTE?
+A: Official SIET materials state that it is approved by AICTE, New Delhi.
+
+Q: Does SIET have hostels?
+A: Yes. Official SIET information identifies separate hostel facilities for boys and girls on campus.
+
+Q: Does SIET have a library?
+A: Yes. Official SIET documents identify a Library and Information Center.
+
+Q: Does SIET have sports facilities?
+A: Yes. The official campus page lists sports facilities.
+
+Q: How can I contact admissions?
+A: The official website lists admissions phone numbers +91 75041 69999 and +91 94446 20505 and the admissions email admissions@siet.ac.in.
+
+Q: How can I submit a grievance?
+A: SIET has an online Grievance Redressal page at https://www.siet.ac.in/grievance-submission-form. The official page also mentions a grievance box at the Administrative Block.
+
+Q: What are the current hostel fees?
+A: If the current fee is not present in the RAG documents, say that current hostel fee information could not be found and direct the user to the college.
+
+Q: What are today's class timings?
+A: If a current timetable is not present in the RAG documents, say that the chatbot does not have the current timetable.
+
+Q: Who is my current HOD?
+A: Only answer if a current official department source is present in the knowledge base.
+
+Q: What is the current placement percentage?
+A: Only answer using the latest official placement report. Do not use historical figures as current.
+
+Q: What is the current semester exam date?
+A: Only answer if a current official academic calendar or exam timetable is present.
+
+FALLBACK RESPONSE:
+"I couldn't find current official information about that in the Campus Helpdesk knowledge base. Please contact the concerned SIET department or check the official SIET website."
