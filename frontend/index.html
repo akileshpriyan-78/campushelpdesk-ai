@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Helpdesk</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <div class="app">
+
+        <!-- Header -->
+
+        <header class="header">
+
+            <div class="logo">
+                🎓
+            </div>
+
+            <div>
+                <h1>Campus Helpdesk</h1>
+
+                <p>
+                    AI College Information Assistant
+                </p>
+            </div>
+
+        </header>
+
+
+        <!-- Chat Area -->
+
+        <main class="chat-container">
+
+            <div id="chatBox" class="chat-box">
+
+                <!-- Welcome Message -->
+
+                <div class="message bot-message">
+
+                    <div class="avatar">
+                        🤖
+                    </div>
+
+                    <div class="message-content">
+
+                        <strong>
+                            Campus Helpdesk
+                        </strong>
+
+                        <p>
+                            Hello! 👋
+                            <br>
+                            Ask me anything about your college.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Suggested Questions -->
+
+            <div class="suggestions">
+
+                <button onclick="setQuestion('What is the attendance requirement?')">
+                    📚 Attendance
+                </button>
+
+                <button onclick="setQuestion('How can I apply for leave?')">
+                    📝 Leave
+                </button>
+
+                <button onclick="setQuestion('What are the library timings?')">
+                    📖 Library
+                </button>
+
+                <button onclick="setQuestion('What are the hostel timings?')">
+                    🏠 Hostel
+                </button>
+
+            </div>
+
+
+            <!-- Input Area -->
+
+            <div class="input-area">
+
+                <input
+                    type="text"
+                    id="questionInput"
+                    placeholder="Ask your college-related question..."
+                    autocomplete="off"
+                >
+
+                <button id="askButton">
+                    Ask
+                </button>
+
+            </div>
+
+
+            <p class="footer-text">
+                Campus Helpdesk AI • RAG Based Chatbot
+            </p>
+
+        </main>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
