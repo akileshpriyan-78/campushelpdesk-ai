@@ -1,10 +1,12 @@
 def get_answer(question: str) -> str:
     """
-    This function will connect to the RAG system.
+    Get an answer for a user's question.
 
-    Member 1 will later provide the document retrieval
-    and AI generation logic.
+    The actual RAG retrieval and LLM logic will be
+    connected here later.
     """
 
-    # Temporary response for testing
-    return f"Your question was received: {question}"
+    if not question.strip():
+        return "Please enter a valid question."
+
+    return "RAG service is ready. Waiting for the RAG integration."
